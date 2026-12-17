@@ -1,0 +1,501 @@
+order_id,order_date,status,payment_method,customer_id,city,region,order_lines,units,order_value,order_profit,is_delivered,is_cancelled,is_returned
+1,2025-08-13,Delivered,Cash on Delivery,9,Chennai,South,1,1,599.0,269.0,1,0,0
+2,2025-06-21,Delivered,UPI,68,Bengaluru,South,1,1,2499.0,749.0,1,0,0
+3,2025-10-22,Delivered,Debit Card,50,Delhi,North,1,1,279.2,89.2,1,0,0
+4,2025-05-03,Delivered,UPI,76,Chennai,South,3,5,20995.0,8135.0,1,0,0
+5,2025-12-05,Delivered,Credit Card,55,Bengaluru,South,1,2,2398.0,958.0,1,0,0
+6,2025-07-06,Delivered,Credit Card,1,Bengaluru,South,1,1,5999.0,1699.0,1,0,0
+7,2025-11-01,Delivered,UPI,32,Delhi,North,3,5,6735.2,1945.2,1,0,0
+8,2025-10-28,Delivered,UPI,4,Chennai,South,1,1,799.0,339.0,1,0,0
+9,2025-08-07,Delivered,Cash on Delivery,68,Bengaluru,South,1,2,698.0,318.0,1,0,0
+10,2025-09-07,Delivered,UPI,68,Bengaluru,South,1,1,349.0,159.0,1,0,0
+11,2025-01-30,Delivered,UPI,55,Bengaluru,South,1,1,799.0,279.0,1,0,0
+12,2025-07-08,Delivered,Credit Card,38,Pune,West,1,2,3598.0,1098.0,1,0,0
+13,2025-08-08,Delivered,UPI,49,Madurai,South,1,1,3499.0,1699.0,1,0,0
+14,2025-09-11,Delivered,UPI,23,Hyderabad,South,2,2,1398.0,608.0,1,0,0
+15,2025-05-31,Delivered,Debit Card,46,Mumbai,West,2,2,4133.05,1203.05,1,0,0
+16,2025-05-27,Delivered,UPI,74,Chennai,South,2,3,4497.0,2007.0,1,0,0
+17,2025-11-28,Delivered,UPI,49,Madurai,South,1,1,1439.2,189.2,1,0,0
+18,2025-11-23,Delivered,Debit Card,58,Delhi,North,2,3,5294.65,1604.65,1,0,0
+19,2025-03-09,Delivered,UPI,54,Mumbai,West,1,1,3599.1,1099.1,1,0,0
+20,2025-05-26,Delivered,UPI,56,Delhi,North,1,2,1198.0,518.0,1,0,0
+21,2025-08-08,Delivered,UPI,54,Mumbai,West,2,2,4173.05,1173.05,1,0,0
+22,2025-07-12,Delivered,UPI,21,Kolkata,East,1,2,1498.0,678.0,1,0,0
+23,2025-10-17,Delivered,Credit Card,6,Mumbai,West,2,3,4897.0,1747.0,1,0,0
+24,2025-09-29,Delivered,UPI,22,Hyderabad,South,3,4,4816.1,1606.1,1,0,0
+25,2025-11-24,Delivered,UPI,13,Mumbai,West,1,1,539.1,209.1,1,0,0
+26,2025-05-24,Delivered,UPI,47,Bengaluru,South,1,1,2499.0,749.0,1,0,0
+27,2025-12-04,Delivered,Debit Card,54,Mumbai,West,2,2,4998.0,1918.0,1,0,0
+28,2025-07-11,Delivered,Cash on Delivery,46,Mumbai,West,1,1,999.0,419.0,1,0,0
+29,2025-01-03,Delivered,UPI,69,Bengaluru,South,1,1,999.0,519.0,1,0,0
+30,2025-12-02,Delivered,Debit Card,28,Bengaluru,South,1,2,4998.0,1498.0,1,0,0
+31,2025-09-03,Delivered,UPI,3,Coimbatore,South,4,7,6593.0,2613.0,1,0,0
+32,2025-06-11,Delivered,Cash on Delivery,51,Hyderabad,South,2,2,2998.0,1028.0,1,0,0
+33,2025-03-14,Delivered,Net Banking,75,Bengaluru,South,1,1,3299.0,949.0,1,0,0
+34,2025-07-08,Delivered,Credit Card,14,Bengaluru,South,1,2,4998.0,2498.0,1,0,0
+35,2025-11-10,Delivered,Credit Card,32,Delhi,North,2,3,3077.4,787.4,1,0,0
+36,2025-06-13,Delivered,UPI,22,Hyderabad,South,2,2,4533.05,1533.05,1,0,0
+37,2025-07-12,Delivered,UPI,3,Coimbatore,South,1,3,1797.0,777.0,1,0,0
+38,2025-06-28,Delivered,Credit Card,17,Madurai,South,2,2,3098.0,1018.0,1,0,0
+39,2025-01-09,Cancelled,Debit Card,3,Coimbatore,South,3,3,3097.0,1277.0,0,1,0
+40,2025-11-22,Delivered,Credit Card,54,Mumbai,West,1,1,674.1,264.1,1,0,0
+41,2025-05-31,Delivered,Debit Card,4,Chennai,South,1,2,4998.0,1498.0,1,0,0
+42,2025-10-13,Delivered,UPI,68,Bengaluru,South,2,2,1718.2,618.2,1,0,0
+43,2025-08-21,Delivered,UPI,69,Bengaluru,South,3,4,5596.0,2106.0,1,0,0
+44,2025-11-10,Returned,Cash on Delivery,14,Bengaluru,South,1,1,1999.2,249.2,0,0,1
+45,2025-12-20,Delivered,Cash on Delivery,63,Chennai,South,2,4,4796.0,2106.0,1,0,0
+46,2025-03-12,Delivered,UPI,12,Hyderabad,South,3,4,8846.0,3356.0,1,0,0
+47,2025-05-14,Delivered,UPI,41,Chennai,South,1,1,1299.0,649.0,1,0,0
+48,2025-12-15,Delivered,Debit Card,23,Hyderabad,South,1,1,1799.0,549.0,1,0,0
+49,2025-03-14,Delivered,Cash on Delivery,46,Mumbai,West,2,2,8248.1,2198.1,1,0,0
+50,2025-10-29,Delivered,Net Banking,42,Chennai,South,3,7,4673.5,1783.5,1,0,0
+51,2025-11-30,Delivered,Cash on Delivery,22,Hyderabad,South,1,3,7137.45,2037.45,1,0,0
+52,2025-07-09,Delivered,Cash on Delivery,53,Delhi,North,1,1,1299.0,649.0,1,0,0
+53,2025-03-06,Delivered,UPI,60,Bengaluru,South,1,2,698.0,318.0,1,0,0
+54,2025-01-28,Delivered,Cash on Delivery,47,Bengaluru,South,2,3,6167.1,1977.1,1,0,0
+55,2025-05-12,Delivered,UPI,56,Delhi,North,1,1,1799.0,549.0,1,0,0
+56,2025-11-09,Delivered,Net Banking,32,Delhi,North,2,2,1858.15,668.15,1,0,0
+57,2025-06-02,Delivered,UPI,14,Bengaluru,South,1,1,2499.0,749.0,1,0,0
+58,2025-06-08,Delivered,UPI,49,Madurai,South,1,1,999.0,419.0,1,0,0
+59,2025-11-23,Delivered,UPI,15,Pune,West,3,3,7604.75,2894.75,1,0,0
+60,2025-12-24,Delivered,UPI,50,Delhi,North,1,1,2499.0,749.0,1,0,0
+61,2025-12-04,Cancelled,Credit Card,2,Chennai,South,1,1,1799.0,549.0,0,1,0
+62,2025-10-27,Delivered,Credit Card,56,Delhi,North,2,2,988.2,378.2,1,0,0
+63,2025-12-03,Delivered,Credit Card,69,Bengaluru,South,1,1,799.0,279.0,1,0,0
+64,2025-10-23,Delivered,UPI,76,Chennai,South,1,3,1797.6,567.6,1,0,0
+65,2025-05-30,Delivered,UPI,76,Chennai,South,1,1,6499.0,2499.0,1,0,0
+66,2025-12-24,Delivered,UPI,75,Bengaluru,South,2,4,4186.35,1446.35,1,0,0
+67,2025-08-17,Delivered,Cash on Delivery,60,Bengaluru,South,2,3,10997.0,4897.0,1,0,0
+68,2025-03-01,Delivered,Credit Card,11,Hyderabad,South,4,5,15770.1,4680.1,1,0,0
+69,2025-10-29,Returned,Cash on Delivery,72,Mumbai,West,1,1,799.0,279.0,0,0,1
+70,2025-11-26,Delivered,UPI,69,Bengaluru,South,2,3,11497.3,2247.3,1,0,0
+71,2025-05-12,Delivered,UPI,26,Mumbai,West,1,1,2519.1,819.1,1,0,0
+72,2025-11-20,Delivered,Cash on Delivery,69,Bengaluru,South,2,3,5507.3,1857.3,1,0,0
+73,2025-09-10,Delivered,UPI,17,Madurai,South,2,2,3098.0,1008.0,1,0,0
+74,2025-08-12,Delivered,Credit Card,76,Chennai,South,1,1,899.1,319.1,1,0,0
+75,2025-03-31,Delivered,UPI,60,Bengaluru,South,2,3,1697.0,837.0,1,0,0
+76,2025-02-21,Delivered,UPI,3,Coimbatore,South,3,4,5396.0,2456.0,1,0,0
+77,2025-06-11,Delivered,Cash on Delivery,54,Mumbai,West,2,2,4098.0,1748.0,1,0,0
+78,2025-10-23,Delivered,UPI,24,Chennai,South,2,2,2798.0,968.0,1,0,0
+79,2025-03-11,Returned,UPI,76,Chennai,South,2,2,2398.0,818.0,0,0,1
+80,2025-02-04,Delivered,Cash on Delivery,38,Pune,West,1,1,999.0,419.0,1,0,0
+81,2025-12-10,Delivered,UPI,49,Madurai,South,1,1,449.1,179.1,1,0,0
+82,2025-09-24,Delivered,Cash on Delivery,58,Delhi,North,2,2,3598.0,1518.0,1,0,0
+83,2025-07-09,Delivered,UPI,58,Delhi,North,2,2,1498.0,748.0,1,0,0
+84,2025-07-22,Cancelled,Cash on Delivery,58,Delhi,North,1,2,4748.1,1248.1,0,1,0
+85,2025-02-09,Delivered,UPI,54,Mumbai,West,3,3,9122.05,3722.05,1,0,0
+86,2025-07-31,Delivered,Net Banking,50,Delhi,North,2,2,1298.0,568.0,1,0,0
+87,2025-02-03,Delivered,UPI,51,Hyderabad,South,1,1,6499.0,2499.0,1,0,0
+88,2025-12-17,Returned,Net Banking,77,Coimbatore,South,1,1,1619.1,369.1,0,0,1
+89,2025-11-07,Delivered,Credit Card,49,Madurai,South,3,3,3907.35,1297.35,1,0,0
+90,2025-11-09,Returned,Debit Card,67,Delhi,North,2,2,1953.3,723.3,0,0,1
+91,2025-08-20,Delivered,Debit Card,56,Delhi,North,2,4,6496.2,1836.2,1,0,0
+92,2025-09-01,Delivered,UPI,57,Mumbai,West,1,2,1998.0,1038.0,1,0,0
+93,2025-04-15,Delivered,UPI,43,Chennai,South,2,4,6796.0,2456.0,1,0,0
+94,2025-11-27,Delivered,Credit Card,32,Delhi,North,1,1,849.15,269.15,1,0,0
+95,2025-03-14,Delivered,UPI,22,Hyderabad,South,1,1,1299.0,649.0,1,0,0
+96,2025-08-18,Delivered,Debit Card,54,Mumbai,West,1,1,749.0,339.0,1,0,0
+97,2025-07-14,Delivered,Net Banking,50,Delhi,North,2,2,3038.1,958.1,1,0,0
+98,2025-12-17,Delivered,Debit Card,50,Delhi,North,1,1,899.0,379.0,1,0,0
+99,2025-10-11,Delivered,Credit Card,49,Madurai,South,1,1,809.1,289.1,1,0,0
+100,2025-11-10,Delivered,Credit Card,39,Bengaluru,South,4,4,7616.55,2266.55,1,0,0
+101,2025-09-13,Delivered,UPI,54,Mumbai,West,1,1,1619.1,369.1,1,0,0
+102,2025-10-26,Delivered,Credit Card,51,Hyderabad,South,1,3,1909.95,679.95,1,0,0
+103,2025-02-02,Delivered,Credit Card,60,Bengaluru,South,1,2,3598.0,1098.0,1,0,0
+104,2025-12-21,Delivered,Cash on Delivery,2,Chennai,South,1,1,474.05,204.05,1,0,0
+105,2025-01-01,Cancelled,Credit Card,51,Hyderabad,South,1,1,3499.0,1699.0,0,1,0
+106,2025-11-19,Delivered,UPI,66,Kochi,South,2,2,1358.3,538.3,1,0,0
+107,2025-02-16,Delivered,UPI,22,Hyderabad,South,1,3,2247.0,1017.0,1,0,0
+108,2025-02-28,Delivered,Credit Card,12,Hyderabad,South,2,2,1308.1,518.1,1,0,0
+109,2025-03-25,Delivered,Credit Card,7,Hyderabad,South,1,3,2397.0,1017.0,1,0,0
+110,2025-10-01,Delivered,Cash on Delivery,4,Chennai,South,2,5,12235.75,3295.75,1,0,0
+111,2025-05-31,Delivered,UPI,54,Mumbai,West,1,1,349.0,159.0,1,0,0
+112,2025-09-14,Delivered,Cash on Delivery,50,Delhi,North,1,1,349.0,159.0,1,0,0
+113,2025-09-21,Delivered,Cash on Delivery,67,Delhi,North,2,3,2197.0,937.0,1,0,0
+114,2025-06-22,Delivered,Cash on Delivery,47,Bengaluru,South,1,1,749.0,339.0,1,0,0
+115,2025-03-30,Delivered,Cash on Delivery,69,Bengaluru,South,3,4,10646.15,4716.15,1,0,0
+116,2025-02-18,Delivered,UPI,54,Mumbai,West,2,3,5197.0,2017.0,1,0,0
+117,2025-09-01,Delivered,Credit Card,69,Bengaluru,South,3,4,5366.1,2336.1,1,0,0
+118,2025-04-06,Delivered,UPI,69,Bengaluru,South,1,1,331.55,141.55,1,0,0
+119,2025-12-16,Delivered,UPI,42,Chennai,South,2,2,2798.0,1068.0,1,0,0
+120,2025-12-28,Delivered,Credit Card,54,Mumbai,West,3,6,18994.0,7084.0,1,0,0
+121,2025-06-01,Delivered,Credit Card,4,Chennai,South,1,1,719.1,259.1,1,0,0
+122,2025-09-13,Delivered,Debit Card,76,Chennai,South,1,2,1598.0,558.0,1,0,0
+123,2025-08-06,Returned,UPI,49,Madurai,South,3,4,8056.25,2336.25,0,0,1
+124,2025-10-16,Delivered,UPI,4,Chennai,South,3,3,7647.15,2937.15,1,0,0
+125,2025-03-08,Cancelled,Cash on Delivery,69,Bengaluru,South,1,1,1599.0,679.0,0,1,0
+126,2025-11-03,Cancelled,Cash on Delivery,76,Chennai,South,1,2,1798.0,758.0,0,1,0
+127,2025-11-21,Delivered,Net Banking,6,Mumbai,West,1,1,5399.1,1099.1,1,0,0
+128,2025-10-06,Delivered,Credit Card,68,Bengaluru,South,3,4,10906.1,3886.1,1,0,0
+129,2025-12-04,Delivered,Credit Card,15,Pune,West,2,4,5721.05,2541.05,1,0,0
+130,2025-07-09,Delivered,Cash on Delivery,80,Bengaluru,South,1,1,1599.0,679.0,1,0,0
+131,2025-05-21,Delivered,Cash on Delivery,3,Coimbatore,South,1,1,2374.05,624.05,1,0,0
+132,2025-04-14,Delivered,UPI,3,Coimbatore,South,1,1,999.0,419.0,1,0,0
+133,2025-03-20,Delivered,UPI,7,Hyderabad,South,1,1,6499.0,2499.0,1,0,0
+134,2025-10-26,Delivered,UPI,21,Kolkata,East,2,2,2998.2,1168.2,1,0,0
+135,2025-09-16,Delivered,UPI,7,Hyderabad,South,1,1,599.0,269.0,1,0,0
+136,2025-12-02,Delivered,UPI,17,Madurai,South,1,1,2499.0,1249.0,1,0,0
+137,2025-03-23,Cancelled,Cash on Delivery,22,Hyderabad,South,2,2,6323.05,2773.05,0,1,0
+138,2025-07-01,Delivered,Credit Card,54,Mumbai,West,3,3,5732.05,1612.05,1,0,0
+139,2025-09-19,Delivered,UPI,49,Madurai,South,1,1,3299.0,949.0,1,0,0
+140,2025-07-19,Delivered,UPI,51,Hyderabad,South,1,2,11998.0,3398.0,1,0,0
+141,2025-03-19,Cancelled,UPI,53,Delhi,North,1,1,599.0,269.0,0,1,0
+142,2025-09-02,Delivered,Cash on Delivery,43,Chennai,South,1,1,799.0,279.0,1,0,0
+143,2025-12-26,Delivered,UPI,79,Pune,West,2,2,4458.05,1508.05,1,0,0
+144,2025-01-04,Delivered,UPI,54,Mumbai,West,2,3,9897.3,2097.3,1,0,0
+145,2025-11-29,Delivered,UPI,77,Coimbatore,South,2,3,3297.3,1417.3,1,0,0
+146,2025-03-01,Delivered,Net Banking,51,Hyderabad,South,1,1,599.0,269.0,1,0,0
+147,2025-12-17,Delivered,UPI,75,Bengaluru,South,3,3,3707.1,1617.1,1,0,0
+148,2025-07-23,Delivered,Debit Card,54,Mumbai,West,2,2,4798.0,2348.0,1,0,0
+149,2025-04-17,Delivered,Net Banking,54,Mumbai,West,3,3,5257.05,1847.05,1,0,0
+150,2025-08-20,Delivered,UPI,74,Chennai,South,1,1,899.0,379.0,1,0,0
+151,2025-04-22,Delivered,UPI,68,Bengaluru,South,1,2,1498.0,678.0,1,0,0
+152,2025-11-17,Cancelled,Cash on Delivery,11,Hyderabad,South,4,4,7946.4,2726.4,0,1,0
+153,2025-11-09,Delivered,Credit Card,73,Chennai,South,1,1,1104.15,454.15,1,0,0
+154,2025-07-18,Delivered,Credit Card,54,Mumbai,West,2,2,1768.05,708.05,1,0,0
+155,2025-06-08,Delivered,Cash on Delivery,11,Hyderabad,South,3,4,3196.0,1236.0,1,0,0
+156,2025-12-25,Delivered,Credit Card,32,Delhi,North,3,3,2697.0,1257.0,1,0,0
+157,2025-07-17,Delivered,Credit Card,46,Mumbai,West,3,5,4565.05,2015.05,1,0,0
+158,2025-05-03,Delivered,Credit Card,69,Bengaluru,South,3,3,2309.55,979.55,1,0,0
+159,2025-04-06,Delivered,Credit Card,4,Chennai,South,2,2,1498.0,748.0,1,0,0
+160,2025-08-30,Delivered,Cash on Delivery,32,Delhi,North,2,2,3098.0,1198.0,1,0,0
+161,2025-12-19,Delivered,Credit Card,21,Kolkata,East,2,4,8796.0,2896.0,1,0,0
+162,2025-07-26,Delivered,UPI,7,Hyderabad,South,1,1,499.0,229.0,1,0,0
+163,2025-05-04,Delivered,Cash on Delivery,74,Chennai,South,1,1,999.0,519.0,1,0,0
+164,2025-07-25,Delivered,UPI,76,Chennai,South,1,2,4498.2,998.2,1,0,0
+165,2025-05-29,Delivered,Credit Card,74,Chennai,South,1,1,1439.1,519.1,1,0,0
+166,2025-10-22,Delivered,UPI,68,Bengaluru,South,3,5,5045.0,2385.0,1,0,0
+167,2025-02-18,Delivered,UPI,74,Chennai,South,4,5,10695.0,4935.0,1,0,0
+168,2025-04-18,Delivered,UPI,69,Bengaluru,South,3,3,5217.2,1687.2,1,0,0
+169,2025-04-15,Returned,Cash on Delivery,60,Bengaluru,South,2,2,1498.0,638.0,0,0,1
+170,2025-10-22,Delivered,Credit Card,51,Hyderabad,South,2,2,1618.2,568.2,1,0,0
+171,2025-03-28,Delivered,UPI,22,Hyderabad,South,1,2,3038.1,1198.1,1,0,0
+172,2025-04-23,Delivered,UPI,41,Chennai,South,2,4,13406.3,4366.3,1,0,0
+173,2025-03-09,Delivered,UPI,16,Delhi,North,2,2,3938.1,1268.1,1,0,0
+174,2025-12-04,Cancelled,UPI,19,Chennai,South,2,2,2998.0,978.0,0,1,0
+175,2025-06-02,Cancelled,Credit Card,54,Mumbai,West,2,3,2897.0,1207.0,0,1,0
+176,2025-12-04,Delivered,Cash on Delivery,72,Mumbai,West,1,1,999.0,419.0,1,0,0
+177,2025-04-04,Delivered,UPI,3,Coimbatore,South,1,1,1599.0,679.0,1,0,0
+178,2025-12-20,Delivered,UPI,72,Mumbai,West,3,4,3346.0,1436.0,1,0,0
+179,2025-07-17,Delivered,Cash on Delivery,71,Hyderabad,South,1,1,759.05,299.05,1,0,0
+180,2025-03-06,Delivered,Credit Card,76,Chennai,South,1,1,2499.0,749.0,1,0,0
+181,2025-04-10,Delivered,Debit Card,14,Bengaluru,South,1,1,499.0,229.0,1,0,0
+182,2025-03-21,Delivered,UPI,46,Mumbai,West,1,2,6998.0,3398.0,1,0,0
+183,2025-08-25,Delivered,Debit Card,76,Chennai,South,4,7,6343.0,2633.0,1,0,0
+184,2025-03-15,Delivered,UPI,53,Delhi,North,1,2,4498.2,998.2,1,0,0
+185,2025-02-23,Delivered,Debit Card,43,Chennai,South,2,2,1898.0,908.0,1,0,0
+186,2025-05-20,Delivered,Debit Card,76,Chennai,South,1,2,11998.0,3398.0,1,0,0
+187,2025-11-10,Delivered,Net Banking,41,Chennai,South,3,3,4422.2,1392.2,1,0,0
+188,2025-03-30,Delivered,Cash on Delivery,47,Bengaluru,South,1,2,6998.0,3398.0,1,0,0
+189,2025-10-29,Delivered,UPI,4,Chennai,South,2,2,1448.15,628.15,1,0,0
+190,2025-09-13,Delivered,UPI,7,Hyderabad,South,1,2,998.0,458.0,1,0,0
+191,2025-11-26,Delivered,UPI,51,Hyderabad,South,1,1,399.2,129.2,1,0,0
+192,2025-01-31,Delivered,Cash on Delivery,69,Bengaluru,South,1,1,899.0,379.0,1,0,0
+193,2025-04-03,Delivered,Credit Card,54,Mumbai,West,2,3,3797.0,1587.0,1,0,0
+194,2025-10-11,Delivered,UPI,56,Delhi,North,4,4,7676.45,2496.45,1,0,0
+195,2025-09-14,Delivered,UPI,40,Bengaluru,South,1,1,719.1,199.1,1,0,0
+196,2025-10-08,Delivered,UPI,72,Mumbai,West,2,2,1888.2,718.2,1,0,0
+197,2025-08-19,Delivered,Cash on Delivery,54,Mumbai,West,2,6,20994.15,6144.15,1,0,0
+198,2025-08-15,Delivered,UPI,69,Bengaluru,South,3,3,9847.0,3557.0,1,0,0
+199,2025-05-23,Delivered,Cash on Delivery,14,Bengaluru,South,4,5,17005.05,5185.05,1,0,0
+200,2025-08-12,Delivered,UPI,66,Kochi,South,1,1,3324.05,1524.05,1,0,0
+201,2025-12-22,Delivered,UPI,24,Chennai,South,1,2,1198.0,518.0,1,0,0
+202,2025-08-03,Delivered,UPI,69,Bengaluru,South,1,1,749.0,339.0,1,0,0
+203,2025-11-18,Delivered,Debit Card,80,Bengaluru,South,1,1,1999.2,249.2,1,0,0
+204,2025-08-02,Delivered,UPI,69,Bengaluru,South,3,5,5745.0,2595.0,1,0,0
+205,2025-06-07,Delivered,UPI,39,Bengaluru,South,1,1,999.0,419.0,1,0,0
+206,2025-08-30,Delivered,UPI,32,Delhi,North,1,3,7497.0,2247.0,1,0,0
+207,2025-01-05,Delivered,UPI,68,Bengaluru,South,1,1,599.0,259.0,1,0,0
+208,2025-09-05,Delivered,UPI,80,Bengaluru,South,2,2,3348.0,1408.0,1,0,0
+209,2025-11-28,Delivered,UPI,71,Hyderabad,South,4,7,7984.0,2504.0,1,0,0
+210,2025-11-26,Delivered,UPI,23,Hyderabad,South,1,1,2699.1,949.1,1,0,0
+211,2025-09-10,Delivered,Credit Card,76,Chennai,South,2,4,5896.0,2536.0,1,0,0
+212,2025-12-19,Returned,Credit Card,18,Delhi,North,1,2,698.0,318.0,0,0,1
+213,2025-02-16,Delivered,UPI,43,Chennai,South,2,2,1348.0,678.0,1,0,0
+214,2025-11-10,Delivered,Credit Card,72,Mumbai,West,2,3,2477.2,1177.2,1,0,0
+215,2025-03-07,Delivered,Credit Card,29,Chennai,South,1,2,4998.0,1498.0,1,0,0
+216,2025-01-16,Delivered,Debit Card,51,Hyderabad,South,1,1,899.0,379.0,1,0,0
+217,2025-06-16,Cancelled,UPI,80,Bengaluru,South,3,4,8696.0,3216.0,0,1,0
+218,2025-04-17,Delivered,UPI,68,Bengaluru,South,1,1,2499.0,1249.0,1,0,0
+219,2025-10-20,Delivered,UPI,54,Mumbai,West,3,4,4871.55,1491.55,1,0,0
+220,2025-05-09,Delivered,Credit Card,3,Coimbatore,South,2,3,2997.0,1217.0,1,0,0
+221,2025-03-02,Delivered,UPI,54,Mumbai,West,1,2,1998.0,1038.0,1,0,0
+222,2025-11-28,Delivered,UPI,76,Chennai,South,2,3,1917.1,717.1,1,0,0
+223,2025-07-11,Delivered,UPI,69,Bengaluru,South,1,1,899.1,319.1,1,0,0
+224,2025-06-08,Cancelled,UPI,54,Mumbai,West,2,2,1798.0,798.0,0,1,0
+225,2025-10-21,Delivered,Cash on Delivery,32,Delhi,North,3,4,2986.2,1226.2,1,0,0
+226,2025-04-11,Delivered,Credit Card,60,Bengaluru,South,2,3,3957.05,1597.05,1,0,0
+227,2025-03-28,Delivered,Cash on Delivery,14,Bengaluru,South,3,4,11196.0,3476.0,1,0,0
+228,2025-07-21,Delivered,Debit Card,76,Chennai,South,4,4,4361.1,1491.1,1,0,0
+229,2025-11-04,Delivered,Net Banking,76,Chennai,South,1,1,719.1,199.1,1,0,0
+230,2025-08-04,Returned,Cash on Delivery,53,Delhi,North,1,3,1707.15,687.15,0,0,1
+231,2025-04-03,Delivered,UPI,26,Mumbai,West,1,1,2499.0,749.0,1,0,0
+232,2025-09-12,Delivered,UPI,29,Chennai,South,1,1,6499.0,2499.0,1,0,0
+233,2025-12-24,Delivered,UPI,68,Bengaluru,South,1,1,599.0,259.0,1,0,0
+234,2025-07-05,Delivered,Credit Card,75,Bengaluru,South,2,4,2816.05,1246.05,1,0,0
+235,2025-02-20,Delivered,Cash on Delivery,69,Bengaluru,South,2,2,3338.1,1308.1,1,0,0
+236,2025-10-28,Delivered,UPI,49,Madurai,South,1,3,2547.45,807.45,1,0,0
+237,2025-06-03,Delivered,Credit Card,48,Kolkata,East,2,2,3798.0,1618.0,1,0,0
+238,2025-12-16,Delivered,UPI,72,Mumbai,West,2,2,3898.0,1208.0,1,0,0
+239,2025-06-22,Delivered,Cash on Delivery,16,Delhi,North,2,3,4147.05,1727.05,1,0,0
+240,2025-11-04,Delivered,Debit Card,44,Pune,West,1,1,539.1,209.1,1,0,0
+241,2025-10-09,Delivered,Net Banking,43,Chennai,South,1,2,2208.3,908.3,1,0,0
+242,2025-03-22,Delivered,Credit Card,14,Bengaluru,South,2,2,2848.0,1408.0,1,0,0
+243,2025-09-10,Delivered,UPI,68,Bengaluru,South,1,1,999.0,419.0,1,0,0
+244,2025-11-07,Delivered,Net Banking,14,Bengaluru,South,2,4,4526.55,1496.55,1,0,0
+245,2025-07-20,Delivered,UPI,69,Bengaluru,South,2,2,2418.1,708.1,1,0,0
+246,2025-06-03,Delivered,UPI,8,Hyderabad,South,1,2,1598.0,678.0,1,0,0
+247,2025-02-19,Delivered,Credit Card,53,Delhi,North,1,1,1234.05,584.05,1,0,0
+248,2025-08-17,Delivered,UPI,68,Bengaluru,South,1,1,2249.1,999.1,1,0,0
+249,2025-06-13,Delivered,UPI,69,Bengaluru,South,1,1,999.0,419.0,1,0,0
+250,2025-10-19,Delivered,Cash on Delivery,48,Kolkata,East,1,1,2699.1,949.1,1,0,0
+251,2025-11-05,Cancelled,Cash on Delivery,80,Bengaluru,South,1,1,2519.1,819.1,0,1,0
+252,2025-12-09,Delivered,UPI,51,Hyderabad,South,2,2,4998.05,1778.05,1,0,0
+253,2025-06-14,Delivered,UPI,74,Chennai,South,1,1,2499.0,1249.0,1,0,0
+254,2025-08-19,Delivered,Cash on Delivery,13,Mumbai,West,1,1,499.0,229.0,1,0,0
+255,2025-01-03,Delivered,Credit Card,51,Hyderabad,South,1,1,349.0,159.0,1,0,0
+256,2025-11-19,Delivered,UPI,56,Delhi,North,1,2,3598.0,1098.0,1,0,0
+257,2025-03-05,Delivered,UPI,74,Chennai,South,1,2,1598.0,678.0,1,0,0
+258,2025-08-22,Delivered,Debit Card,62,Kolkata,East,2,2,2148.0,708.0,1,0,0
+259,2025-02-02,Delivered,Debit Card,51,Hyderabad,South,3,3,4957.05,1547.05,1,0,0
+260,2025-05-18,Delivered,UPI,67,Delhi,North,2,2,1518.1,538.1,1,0,0
+261,2025-03-10,Delivered,Credit Card,22,Hyderabad,South,1,1,499.0,229.0,1,0,0
+262,2025-02-27,Delivered,Debit Card,46,Mumbai,West,2,3,8297.0,3447.0,1,0,0
+263,2025-12-07,Delivered,Cash on Delivery,50,Delhi,North,2,3,12297.05,3297.05,1,0,0
+264,2025-12-02,Delivered,UPI,54,Mumbai,West,1,1,1799.0,549.0,1,0,0
+265,2025-06-16,Delivered,Debit Card,22,Hyderabad,South,2,3,11297.0,3947.0,1,0,0
+266,2025-09-15,Delivered,UPI,3,Coimbatore,South,1,2,1498.0,678.0,1,0,0
+267,2025-02-24,Delivered,UPI,60,Bengaluru,South,3,4,7796.0,3186.0,1,0,0
+268,2025-08-04,Delivered,UPI,32,Delhi,North,1,1,719.1,199.1,1,0,0
+269,2025-09-05,Delivered,Debit Card,75,Bengaluru,South,1,1,3299.0,949.0,1,0,0
+270,2025-11-23,Delivered,Debit Card,54,Mumbai,West,2,2,7648.1,2398.1,1,0,0
+271,2025-11-03,Delivered,UPI,60,Bengaluru,South,2,2,2103.15,873.15,1,0,0
+272,2025-04-25,Delivered,Cash on Delivery,66,Kochi,South,3,3,5147.1,1827.1,1,0,0
+273,2025-10-05,Delivered,Cash on Delivery,71,Hyderabad,South,3,4,7846.0,2466.0,1,0,0
+274,2025-09-03,Delivered,Credit Card,20,Chennai,South,2,2,3748.1,1128.1,1,0,0
+275,2025-10-05,Delivered,Debit Card,28,Bengaluru,South,1,2,2208.3,908.3,1,0,0
+276,2025-03-13,Cancelled,Cash on Delivery,69,Bengaluru,South,1,3,1797.0,777.0,0,1,0
+277,2025-02-26,Delivered,UPI,69,Bengaluru,South,1,1,1799.0,549.0,1,0,0
+278,2025-08-30,Delivered,Cash on Delivery,76,Chennai,South,2,4,4196.0,2036.0,1,0,0
+279,2025-04-22,Delivered,UPI,70,Chennai,South,3,3,4082.05,1492.05,1,0,0
+280,2025-06-07,Delivered,UPI,9,Chennai,South,1,1,2519.1,819.1,1,0,0
+281,2025-11-14,Delivered,Cash on Delivery,60,Bengaluru,South,2,2,3298.2,968.2,1,0,0
+282,2025-04-29,Returned,Cash on Delivery,69,Bengaluru,South,1,2,5318.1,1918.1,0,0,1
+283,2025-09-28,Delivered,UPI,72,Mumbai,West,1,1,1619.1,369.1,1,0,0
+284,2025-11-09,Returned,Debit Card,68,Bengaluru,South,2,3,1547.0,697.0,0,0,1
+285,2025-08-11,Delivered,Net Banking,49,Madurai,South,2,2,1738.1,688.1,1,0,0
+286,2025-06-01,Delivered,Cash on Delivery,4,Chennai,South,2,2,1203.05,493.05,1,0,0
+287,2025-06-05,Delivered,Cash on Delivery,3,Coimbatore,South,1,3,4797.0,2037.0,1,0,0
+288,2025-03-19,Delivered,UPI,60,Bengaluru,South,1,3,7497.0,3747.0,1,0,0
+289,2025-10-26,Delivered,Credit Card,76,Chennai,South,4,6,8274.3,3054.3,1,0,0
+290,2025-08-22,Delivered,UPI,32,Delhi,North,1,1,539.1,199.1,1,0,0
+291,2025-05-31,Cancelled,Credit Card,51,Hyderabad,South,1,1,749.0,339.0,0,1,0
+292,2025-11-16,Delivered,UPI,29,Chennai,South,1,2,1698.3,538.3,1,0,0
+293,2025-05-05,Delivered,Credit Card,38,Pune,West,3,4,6476.1,2166.1,1,0,0
+294,2025-01-18,Delivered,Credit Card,69,Bengaluru,South,3,4,13571.05,4351.05,1,0,0
+295,2025-05-21,Delivered,Debit Card,17,Madurai,South,1,2,1708.1,668.1,1,0,0
+296,2025-11-13,Delivered,Cash on Delivery,42,Chennai,South,1,1,2699.1,949.1,1,0,0
+297,2025-10-29,Delivered,UPI,32,Delhi,North,3,4,11746.3,4046.3,1,0,0
+298,2025-11-05,Delivered,Debit Card,15,Pune,West,1,2,2718.3,878.3,1,0,0
+299,2025-10-29,Delivered,Credit Card,32,Delhi,North,1,2,2718.3,878.3,1,0,0
+300,2025-09-17,Delivered,UPI,32,Delhi,North,1,2,1348.2,528.2,1,0,0
+301,2025-06-23,Returned,UPI,54,Mumbai,West,1,1,1299.0,649.0,0,0,1
+302,2025-08-15,Delivered,Credit Card,54,Mumbai,West,1,3,3897.0,1947.0,1,0,0
+303,2025-12-17,Delivered,UPI,54,Mumbai,West,1,1,949.05,369.05,1,0,0
+304,2025-01-25,Delivered,Cash on Delivery,15,Pune,West,1,1,599.0,259.0,1,0,0
+305,2025-02-13,Delivered,Credit Card,54,Mumbai,West,2,4,3596.0,1516.0,1,0,0
+306,2025-03-15,Delivered,Cash on Delivery,76,Chennai,South,1,1,999.0,519.0,1,0,0
+307,2025-10-03,Delivered,Credit Card,68,Bengaluru,South,1,1,749.0,339.0,1,0,0
+308,2025-09-23,Delivered,UPI,72,Mumbai,West,1,1,499.0,229.0,1,0,0
+309,2025-06-14,Delivered,Cash on Delivery,3,Coimbatore,South,2,2,7578.1,2858.1,1,0,0
+310,2025-01-06,Delivered,UPI,66,Kochi,South,2,2,2990.6,1100.6,1,0,0
+311,2025-02-11,Delivered,Credit Card,69,Bengaluru,South,1,1,3299.0,949.0,1,0,0
+312,2025-04-09,Delivered,Cash on Delivery,60,Bengaluru,South,1,2,1998.0,838.0,1,0,0
+313,2025-10-06,Delivered,Cash on Delivery,72,Mumbai,West,1,1,719.1,199.1,1,0,0
+314,2025-01-27,Delivered,UPI,76,Chennai,South,1,2,6298.2,2698.2,1,0,0
+315,2025-06-18,Delivered,Credit Card,75,Bengaluru,South,1,1,719.1,199.1,1,0,0
+316,2025-02-19,Delivered,Cash on Delivery,74,Chennai,South,2,3,2947.2,1207.2,1,0,0
+317,2025-11-06,Delivered,Debit Card,43,Chennai,South,1,1,509.15,179.15,1,0,0
+318,2025-03-30,Delivered,UPI,54,Mumbai,West,2,2,4098.0,1428.0,1,0,0
+319,2025-10-08,Delivered,Net Banking,9,Chennai,South,1,3,7497.0,2247.0,1,0,0
+320,2025-04-22,Delivered,Credit Card,3,Coimbatore,South,1,1,2499.0,749.0,1,0,0
+321,2025-12-25,Delivered,Debit Card,77,Coimbatore,South,3,4,9451.15,2851.15,1,0,0
+322,2025-11-17,Delivered,Credit Card,54,Mumbai,West,2,3,1357.45,487.45,1,0,0
+323,2025-04-06,Delivered,Cash on Delivery,69,Bengaluru,South,1,1,599.0,269.0,1,0,0
+324,2025-02-03,Delivered,UPI,54,Mumbai,West,1,1,999.0,419.0,1,0,0
+325,2025-05-25,Delivered,Credit Card,29,Chennai,South,1,1,1799.0,549.0,1,0,0
+326,2025-10-25,Delivered,Credit Card,55,Bengaluru,South,1,3,2547.45,1107.45,1,0,0
+327,2025-10-26,Delivered,UPI,6,Mumbai,West,2,3,10197.4,1267.4,1,0,0
+328,2025-05-09,Delivered,UPI,66,Kochi,South,1,1,2799.0,1099.0,1,0,0
+329,2025-12-21,Delivered,Credit Card,60,Bengaluru,South,2,2,3008.05,1118.05,1,0,0
+330,2025-08-12,Delivered,UPI,76,Chennai,South,2,2,1868.05,758.05,1,0,0
+331,2025-09-12,Delivered,UPI,5,Chennai,South,1,1,2499.0,749.0,1,0,0
+332,2025-12-30,Returned,Debit Card,75,Bengaluru,South,1,2,1598.0,558.0,0,0,1
+333,2025-01-09,Cancelled,UPI,51,Hyderabad,South,2,2,2618.1,888.1,0,1,0
+334,2025-12-03,Delivered,UPI,65,Bengaluru,South,3,3,5097.0,2487.0,1,0,0
+335,2025-03-04,Delivered,Credit Card,68,Bengaluru,South,2,2,2498.0,1058.0,1,0,0
+336,2025-12-29,Delivered,Cash on Delivery,11,Hyderabad,South,3,4,6546.1,1946.1,1,0,0
+337,2025-12-06,Delivered,Debit Card,69,Bengaluru,South,1,2,4998.0,1498.0,1,0,0
+338,2025-01-09,Delivered,Credit Card,60,Bengaluru,South,1,1,2374.05,624.05,1,0,0
+339,2025-12-12,Delivered,UPI,53,Delhi,North,2,3,4677.1,1457.1,1,0,0
+340,2025-10-30,Delivered,UPI,69,Bengaluru,South,1,1,1079.1,359.1,1,0,0
+341,2025-08-28,Delivered,UPI,2,Chennai,South,1,1,6499.0,2499.0,1,0,0
+342,2025-02-18,Delivered,UPI,67,Delhi,North,1,1,1799.0,549.0,1,0,0
+343,2025-03-03,Delivered,UPI,29,Chennai,South,1,1,2499.0,749.0,1,0,0
+344,2025-04-20,Delivered,Net Banking,74,Chennai,South,1,1,799.0,339.0,1,0,0
+345,2025-03-28,Delivered,UPI,41,Chennai,South,1,1,799.0,339.0,1,0,0
+346,2025-11-21,Delivered,UPI,32,Delhi,North,1,1,4799.2,499.2,1,0,0
+347,2025-03-01,Cancelled,Cash on Delivery,58,Delhi,North,2,3,5747.0,1837.0,0,1,0
+348,2025-06-13,Delivered,Cash on Delivery,69,Bengaluru,South,3,3,4477.1,1587.1,1,0,0
+349,2025-07-05,Delivered,UPI,71,Hyderabad,South,1,1,3299.0,949.0,1,0,0
+350,2025-06-16,Delivered,Credit Card,21,Kolkata,East,3,6,6194.0,3114.0,1,0,0
+351,2025-12-11,Delivered,UPI,3,Coimbatore,South,2,4,7696.0,3716.0,1,0,0
+352,2025-09-16,Delivered,Debit Card,54,Mumbai,West,1,1,5399.1,1099.1,1,0,0
+353,2025-03-17,Delivered,UPI,14,Bengaluru,South,1,2,1798.0,758.0,1,0,0
+354,2025-11-09,Delivered,Debit Card,74,Chennai,South,4,6,11834.4,4064.4,1,0,0
+355,2025-08-28,Delivered,Debit Card,32,Delhi,North,2,2,2198.0,1028.0,1,0,0
+356,2025-09-14,Delivered,Cash on Delivery,6,Mumbai,West,1,1,749.0,339.0,1,0,0
+357,2025-06-17,Delivered,Cash on Delivery,22,Hyderabad,South,1,1,749.0,339.0,1,0,0
+358,2025-12-15,Delivered,Debit Card,49,Madurai,South,2,4,3596.0,1326.0,1,0,0
+359,2025-04-14,Delivered,UPI,49,Madurai,South,1,1,499.0,229.0,1,0,0
+360,2025-06-08,Delivered,Cash on Delivery,58,Delhi,North,2,2,2598.0,1198.0,1,0,0
+361,2025-08-12,Delivered,UPI,62,Kolkata,East,1,1,2499.0,749.0,1,0,0
+362,2025-06-21,Delivered,Cash on Delivery,69,Bengaluru,South,2,3,1597.0,717.0,1,0,0
+363,2025-11-20,Delivered,Debit Card,48,Kolkata,East,1,1,1439.1,519.1,1,0,0
+364,2025-09-01,Delivered,UPI,5,Chennai,South,2,2,3218.1,948.1,1,0,0
+365,2025-02-03,Delivered,UPI,76,Chennai,South,2,2,3698.0,1478.0,1,0,0
+366,2025-03-03,Returned,UPI,4,Chennai,South,1,1,2999.0,1249.0,0,0,1
+367,2025-03-20,Delivered,Credit Card,76,Chennai,South,1,1,749.0,339.0,1,0,0
+368,2025-04-26,Delivered,Credit Card,4,Chennai,South,1,1,349.0,159.0,1,0,0
+369,2025-11-20,Delivered,Debit Card,9,Chennai,South,1,1,1619.1,369.1,1,0,0
+370,2025-09-08,Delivered,Credit Card,69,Bengaluru,South,1,1,2499.0,749.0,1,0,0
+371,2025-08-07,Delivered,Debit Card,57,Mumbai,West,3,4,9366.05,3516.05,1,0,0
+372,2025-12-26,Delivered,UPI,71,Hyderabad,South,1,1,349.0,159.0,1,0,0
+373,2025-06-08,Cancelled,Cash on Delivery,14,Bengaluru,South,1,1,1799.0,549.0,0,1,0
+374,2025-08-12,Delivered,Credit Card,60,Bengaluru,South,1,1,599.0,269.0,1,0,0
+375,2025-02-26,Delivered,UPI,60,Bengaluru,South,1,1,499.0,229.0,1,0,0
+376,2025-07-30,Delivered,UPI,67,Delhi,North,2,3,7317.1,2157.1,1,0,0
+377,2025-02-22,Delivered,UPI,58,Delhi,North,2,4,1946.0,856.0,1,0,0
+378,2025-01-10,Delivered,Debit Card,76,Chennai,South,2,2,3798.0,1518.0,1,0,0
+379,2025-11-23,Delivered,UPI,37,Bengaluru,South,4,6,18414.9,4004.9,1,0,0
+380,2025-03-07,Delivered,Credit Card,76,Chennai,South,2,5,6045.0,1975.0,1,0,0
+381,2025-09-11,Delivered,Debit Card,17,Madurai,South,1,2,1708.1,668.1,1,0,0
+382,2025-09-01,Delivered,UPI,69,Bengaluru,South,1,1,599.0,259.0,1,0,0
+383,2025-11-12,Delivered,Credit Card,32,Delhi,North,1,1,799.0,339.0,1,0,0
+384,2025-10-25,Delivered,Debit Card,74,Chennai,South,3,5,2925.5,1125.5,1,0,0
+385,2025-03-18,Delivered,Debit Card,67,Delhi,North,3,6,8414.4,2584.4,1,0,0
+386,2025-11-15,Delivered,Credit Card,76,Chennai,South,2,3,2447.1,1017.1,1,0,0
+387,2025-12-01,Delivered,UPI,23,Hyderabad,South,2,3,4767.1,1617.1,1,0,0
+388,2025-09-29,Delivered,UPI,54,Mumbai,West,3,5,10470.05,4180.05,1,0,0
+389,2025-12-08,Delivered,UPI,22,Hyderabad,South,4,5,12285.1,3985.1,1,0,0
+390,2025-06-08,Delivered,Credit Card,69,Bengaluru,South,1,1,799.0,339.0,1,0,0
+391,2025-09-03,Delivered,UPI,76,Chennai,South,1,1,499.0,229.0,1,0,0
+392,2025-08-22,Delivered,Credit Card,74,Chennai,South,3,4,8396.0,2726.0,1,0,0
+393,2025-08-29,Cancelled,Cash on Delivery,50,Delhi,North,4,5,17595.0,6085.0,0,1,0
+394,2025-08-03,Cancelled,Cash on Delivery,68,Bengaluru,South,1,1,349.0,159.0,0,1,0
+395,2025-11-08,Delivered,Cash on Delivery,55,Bengaluru,South,1,2,848.3,308.3,1,0,0
+396,2025-05-27,Delivered,Credit Card,49,Madurai,South,1,2,5698.1,2198.1,1,0,0
+397,2025-09-14,Delivered,Credit Card,14,Bengaluru,South,4,4,5746.0,2086.0,1,0,0
+398,2025-05-17,Delivered,UPI,40,Bengaluru,South,2,2,4798.0,2348.0,1,0,0
+399,2025-08-08,Returned,Debit Card,8,Hyderabad,South,1,1,2799.0,1099.0,0,0,1
+400,2025-10-13,Delivered,Credit Card,58,Delhi,North,2,3,2842.4,712.4,1,0,0
+401,2025-12-20,Delivered,Credit Card,32,Delhi,North,2,3,4397.0,1437.0,1,0,0
+402,2025-10-11,Delivered,UPI,71,Hyderabad,South,2,5,21195.9,3295.9,1,0,0
+403,2025-07-09,Delivered,Cash on Delivery,46,Mumbai,West,2,2,1398.0,608.0,1,0,0
+404,2025-11-09,Delivered,Cash on Delivery,3,Coimbatore,South,3,3,4897.2,1747.2,1,0,0
+405,2025-10-05,Delivered,UPI,15,Pune,West,1,3,1272.45,462.45,1,0,0
+406,2025-12-18,Delivered,Net Banking,54,Mumbai,West,1,1,999.0,419.0,1,0,0
+407,2025-10-14,Delivered,Cash on Delivery,9,Chennai,South,2,2,3098.0,1008.0,1,0,0
+408,2025-09-04,Delivered,UPI,50,Delhi,North,1,1,799.0,339.0,1,0,0
+409,2025-11-11,Delivered,UPI,42,Chennai,South,3,3,2762.25,902.25,1,0,0
+410,2025-01-15,Delivered,Cash on Delivery,54,Mumbai,West,1,1,2499.0,749.0,1,0,0
+411,2025-08-05,Delivered,Cash on Delivery,73,Chennai,South,1,1,1799.0,549.0,1,0,0
+412,2025-01-26,Cancelled,Debit Card,76,Chennai,South,3,5,4495.0,1715.0,0,1,0
+413,2025-03-29,Delivered,UPI,47,Bengaluru,South,2,3,2312.1,962.1,1,0,0
+414,2025-05-20,Delivered,Credit Card,46,Mumbai,West,4,4,5896.0,2576.0,1,0,0
+415,2025-09-05,Delivered,UPI,11,Hyderabad,South,3,3,7897.0,3107.0,1,0,0
+416,2025-10-09,Delivered,UPI,69,Bengaluru,South,2,3,4597.3,1907.3,1,0,0
+417,2025-05-22,Delivered,Credit Card,76,Chennai,South,2,4,6146.0,1986.0,1,0,0
+418,2025-03-21,Delivered,Cash on Delivery,70,Chennai,South,2,3,5852.05,1832.05,1,0,0
+419,2025-09-29,Delivered,Debit Card,68,Bengaluru,South,3,4,9796.0,3086.0,1,0,0
+420,2025-08-26,Delivered,UPI,21,Kolkata,East,1,3,1797.0,777.0,1,0,0
+421,2025-02-13,Delivered,Cash on Delivery,54,Mumbai,West,1,1,1519.05,599.05,1,0,0
+422,2025-10-08,Delivered,Credit Card,60,Bengaluru,South,1,1,5849.1,1849.1,1,0,0
+423,2025-05-29,Delivered,UPI,16,Delhi,North,1,1,6499.0,2499.0,1,0,0
+424,2025-10-19,Delivered,UPI,35,Chennai,South,1,1,4799.2,499.2,1,0,0
+425,2025-05-11,Delivered,Credit Card,49,Madurai,South,1,1,799.0,279.0,1,0,0
+426,2025-09-19,Delivered,Cash on Delivery,69,Bengaluru,South,1,3,2397.0,1017.0,1,0,0
+427,2025-10-06,Delivered,Credit Card,41,Chennai,South,3,4,3986.5,1036.5,1,0,0
+428,2025-10-30,Delivered,UPI,11,Hyderabad,South,2,3,7457.4,2777.4,1,0,0
+429,2025-08-12,Delivered,Credit Card,75,Bengaluru,South,1,2,3598.0,1098.0,1,0,0
+430,2025-02-04,Delivered,Cash on Delivery,29,Chennai,South,1,1,599.0,259.0,1,0,0
+431,2025-02-27,Delivered,UPI,66,Kochi,South,3,3,6397.0,2877.0,1,0,0
+432,2025-06-12,Delivered,UPI,54,Mumbai,West,1,1,5999.0,1699.0,1,0,0
+433,2025-09-26,Delivered,UPI,13,Mumbai,West,1,2,2598.0,1298.0,1,0,0
+434,2025-10-08,Delivered,UPI,45,Kochi,South,1,1,999.0,419.0,1,0,0
+435,2025-08-13,Delivered,Credit Card,48,Kolkata,East,3,5,6995.0,2295.0,1,0,0
+436,2025-06-03,Delivered,UPI,50,Delhi,North,3,4,8396.0,2876.0,1,0,0
+437,2025-03-28,Delivered,Debit Card,68,Bengaluru,South,2,2,6498.0,2248.0,1,0,0
+438,2025-07-08,Delivered,UPI,60,Bengaluru,South,1,1,1599.0,679.0,1,0,0
+439,2025-07-07,Delivered,Credit Card,49,Madurai,South,1,1,799.0,279.0,1,0,0
+440,2025-01-14,Delivered,UPI,66,Kochi,South,1,2,4498.2,1998.2,1,0,0
+441,2025-02-17,Delivered,UPI,62,Kolkata,East,3,4,9396.0,3576.0,1,0,0
+442,2025-01-06,Delivered,Net Banking,56,Delhi,North,2,2,6348.0,1858.0,1,0,0
+443,2025-06-23,Delivered,UPI,70,Chennai,South,1,1,899.0,379.0,1,0,0
+444,2025-08-14,Delivered,Credit Card,73,Chennai,South,3,5,8620.15,2790.15,1,0,0
+445,2025-05-30,Cancelled,Credit Card,68,Bengaluru,South,1,2,1198.0,518.0,0,1,0
+446,2025-08-10,Delivered,Credit Card,52,Chennai,South,1,1,1299.0,649.0,1,0,0
+447,2025-05-17,Delivered,UPI,14,Bengaluru,South,2,2,6498.0,2248.0,1,0,0
+448,2025-08-23,Delivered,Credit Card,76,Chennai,South,1,2,1798.0,758.0,1,0,0
+449,2025-08-24,Delivered,Debit Card,60,Bengaluru,South,2,4,7001.15,2701.15,1,0,0
+450,2025-07-24,Delivered,Credit Card,60,Bengaluru,South,1,1,2499.0,749.0,1,0,0
+451,2025-12-17,Delivered,Cash on Delivery,74,Chennai,South,2,2,4098.0,1748.0,1,0,0
+452,2025-04-29,Delivered,Debit Card,54,Mumbai,West,2,4,5696.0,2386.0,1,0,0
+453,2025-05-30,Delivered,UPI,60,Bengaluru,South,1,1,2499.0,749.0,1,0,0
+454,2025-11-17,Delivered,Cash on Delivery,13,Mumbai,West,1,1,999.0,519.0,1,0,0
+455,2025-07-13,Delivered,Debit Card,69,Bengaluru,South,1,1,5999.0,1699.0,1,0,0
+456,2025-04-19,Delivered,Credit Card,60,Bengaluru,South,1,1,2699.1,949.1,1,0,0
+457,2025-09-19,Delivered,UPI,74,Chennai,South,2,4,6296.0,2206.0,1,0,0
+458,2025-12-01,Returned,UPI,75,Bengaluru,South,1,1,2999.0,1249.0,0,0,1
+459,2025-06-02,Delivered,Credit Card,54,Mumbai,West,1,1,499.0,229.0,1,0,0
+460,2025-10-15,Delivered,Credit Card,23,Hyderabad,South,3,3,4452.35,1742.35,1,0,0
+461,2025-07-07,Delivered,UPI,62,Kolkata,East,1,1,2499.0,749.0,1,0,0
+462,2025-12-12,Delivered,Net Banking,51,Hyderabad,South,2,2,2373.1,1003.1,1,0,0
+463,2025-06-20,Delivered,UPI,54,Mumbai,West,2,4,2496.0,1106.0,1,0,0
+464,2025-10-04,Returned,UPI,38,Pune,West,1,1,899.0,379.0,0,0,1
+465,2025-10-15,Delivered,UPI,41,Chennai,South,2,3,4407.35,1317.35,1,0,0
+466,2025-06-13,Delivered,Credit Card,60,Bengaluru,South,1,1,1799.0,549.0,1,0,0
+467,2025-05-21,Delivered,Debit Card,54,Mumbai,West,2,2,6998.0,2748.0,1,0,0
+468,2025-05-10,Delivered,Credit Card,60,Bengaluru,South,2,4,8596.0,3956.0,1,0,0
+469,2025-06-15,Delivered,UPI,54,Mumbai,West,3,5,12295.0,5385.0,1,0,0
+470,2025-12-01,Delivered,Cash on Delivery,3,Coimbatore,South,3,4,8746.0,4086.0,1,0,0
+471,2025-02-20,Delivered,UPI,67,Delhi,North,2,2,4448.1,1678.1,1,0,0
+472,2025-12-18,Delivered,Cash on Delivery,76,Chennai,South,1,1,2969.1,619.1,1,0,0
+473,2025-09-28,Delivered,UPI,74,Chennai,South,1,3,2847.15,1107.15,1,0,0
+474,2025-04-09,Delivered,Cash on Delivery,68,Bengaluru,South,2,4,3596.0,1316.0,1,0,0
+475,2025-08-01,Delivered,Debit Card,56,Delhi,North,2,3,4677.1,1457.1,1,0,0
+476,2025-10-14,Delivered,Credit Card,76,Chennai,South,2,3,3737.2,967.2,1,0,0
+477,2025-09-16,Delivered,Credit Card,32,Delhi,North,1,1,949.05,369.05,1,0,0
+478,2025-11-05,Delivered,Credit Card,54,Mumbai,West,1,2,698.0,318.0,1,0,0
+479,2025-11-22,Delivered,Credit Card,46,Mumbai,West,2,2,1698.2,598.2,1,0,0
+480,2025-10-14,Delivered,UPI,42,Chennai,South,2,3,3957.3,1407.3,1,0,0
+481,2025-01-30,Delivered,UPI,74,Chennai,South,2,4,10301.15,2731.15,1,0,0
+482,2025-12-06,Delivered,UPI,58,Delhi,North,1,1,599.0,269.0,1,0,0
+483,2025-08-24,Delivered,UPI,69,Bengaluru,South,2,2,2508.05,738.05,1,0,0
+484,2025-12-08,Delivered,Cash on Delivery,42,Chennai,South,1,1,799.0,279.0,1,0,0
+485,2025-02-23,Delivered,UPI,54,Mumbai,West,1,1,3999.0,1499.0,1,0,0
+486,2025-08-08,Cancelled,UPI,32,Delhi,North,1,2,1798.0,758.0,0,1,0
+487,2025-08-06,Cancelled,Cash on Delivery,69,Bengaluru,South,1,3,7497.0,2247.0,0,1,0
+488,2025-11-18,Delivered,UPI,51,Hyderabad,South,3,4,15966.3,5696.3,1,0,0
+489,2025-09-30,Delivered,Credit Card,22,Hyderabad,South,2,2,3398.0,1128.0,1,0,0
+490,2025-10-10,Delivered,UPI,3,Coimbatore,South,2,5,12010.45,2460.45,1,0,0
+491,2025-12-23,Delivered,UPI,18,Delhi,North,1,1,5999.0,1699.0,1,0,0
+492,2025-12-13,Delivered,Cash on Delivery,12,Hyderabad,South,1,1,1299.0,649.0,1,0,0
+493,2025-08-18,Delivered,UPI,32,Delhi,North,1,1,2999.0,1249.0,1,0,0
+494,2025-10-09,Delivered,Credit Card,41,Chennai,South,1,1,5524.15,1524.15,1,0,0
+495,2025-01-03,Cancelled,UPI,3,Coimbatore,South,1,1,3499.0,1699.0,0,1,0
+496,2025-12-04,Delivered,Credit Card,43,Chennai,South,3,4,6046.0,2066.0,1,0,0
+497,2025-02-10,Delivered,UPI,69,Bengaluru,South,1,1,999.0,419.0,1,0,0
+498,2025-02-22,Delivered,Credit Card,51,Hyderabad,South,1,1,2499.0,749.0,1,0,0
+499,2025-10-09,Delivered,UPI,60,Bengaluru,South,1,1,1299.0,649.0,1,0,0
+500,2025-09-17,Delivered,Cash on Delivery,7,Hyderabad,South,1,1,5999.0,1699.0,1,0,0

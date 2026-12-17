@@ -1,0 +1,81 @@
+customer_id,customer_name,city,state,signup_date,delivered_orders,lifetime_value,lifetime_profit,first_order,last_order,total_orders,segment,region,signup_year,days_since_last_order,repeat_customer
+1,Arun Nair,Bengaluru,Karnataka,2024-02-19,1,5999.0,1699.0,2025-07-06,2025-07-06,1,Bronze,South,2024,178.0,One-time
+2,Karthik Bose,Chennai,Tamil Nadu,2025-08-19,2,6973.05,2703.05,2025-08-28,2025-12-21,3,Bronze,South,2025,10.0,Repeat
+3,Divya Murthy,Coimbatore,Tamil Nadu,2024-03-29,15,71476.8,27116.8,2025-02-21,2025-12-11,17,Gold,South,2024,20.0,Repeat
+4,Priya Verma,Chennai,Tamil Nadu,2024-04-02,9,30897.2,10357.2,2025-04-06,2025-10-29,10,Silver,South,2024,63.0,Repeat
+5,Varsha Verma,Chennai,Tamil Nadu,2025-08-02,2,5717.1,1697.1,2025-09-01,2025-09-12,2,Bronze,South,2025,110.0,Repeat
+6,Meena Singh,Mumbai,Maharashtra,2025-08-19,4,21242.5,4452.5,2025-09-14,2025-11-21,4,Silver,West,2025,40.0,Repeat
+7,Divya Shetty,Hyderabad,Telangana,2024-02-20,6,16991.0,6171.0,2025-03-20,2025-09-17,6,Silver,South,2024,105.0,Repeat
+8,Harini Raj,Hyderabad,Telangana,2024-05-16,1,1598.0,678.0,2025-06-03,2025-06-03,2,Bronze,South,2024,211.0,One-time
+9,Kavya Verma,Chennai,Tamil Nadu,2024-04-30,5,15332.2,4712.2,2025-06-07,2025-11-20,5,Silver,South,2024,41.0,Repeat
+10,Yogesh Das,Hyderabad,Telangana,2024-07-04,0,0.0,0.0,,,0,Never bought,South,2024,,Never bought
+11,Meena Shetty,Hyderabad,Telangana,2024-07-11,5,40866.6,13746.6,2025-03-01,2025-12-29,6,Gold,South,2024,2.0,Repeat
+12,Janani Iyer,Hyderabad,Telangana,2024-03-05,3,11453.1,4523.1,2025-02-28,2025-12-13,3,Bronze,South,2024,18.0,Repeat
+13,Yogesh Raj,Mumbai,Maharashtra,2025-05-23,4,4635.1,2255.1,2025-08-19,2025-11-24,4,Bronze,West,2025,37.0,Repeat
+14,Deepa Bose,Bengaluru,Karnataka,2024-11-17,10,57613.6,20133.6,2025-03-17,2025-11-07,12,Gold,South,2024,54.0,Repeat
+15,Rahul Shetty,Pune,Maharashtra,2025-01-05,5,17915.55,7035.55,2025-01-25,2025-12-04,5,Silver,West,2025,27.0,Repeat
+16,Kavya Singh,Delhi,Delhi,2024-09-06,3,14584.15,5494.15,2025-03-09,2025-06-22,3,Silver,North,2024,192.0,Repeat
+17,Karthik Shetty,Madurai,Tamil Nadu,2025-05-21,5,12111.2,4611.2,2025-05-21,2025-12-02,5,Silver,South,2025,29.0,Repeat
+18,Gopal Gupta,Delhi,Delhi,2024-10-21,1,5999.0,1699.0,2025-12-23,2025-12-23,2,Bronze,North,2024,8.0,One-time
+19,Anitha Sharma,Chennai,Tamil Nadu,2025-03-04,0,0.0,0.0,,,1,Never bought,South,2025,,Never bought
+20,Pranav Gupta,Chennai,Tamil Nadu,2025-05-15,1,3748.1,1128.1,2025-09-03,2025-09-03,1,Bronze,South,2025,119.0,One-time
+21,Priya Raj,Kolkata,West Bengal,2024-03-20,5,21283.2,8633.2,2025-06-16,2025-12-19,5,Silver,East,2024,12.0,Repeat
+22,Suresh Bose,Hyderabad,Telangana,2024-11-17,11,51298.8,17668.8,2025-02-16,2025-12-08,12,Gold,South,2024,23.0,Repeat
+23,Arun Rao,Hyderabad,Telangana,2025-08-16,5,15115.55,5465.55,2025-09-11,2025-12-15,5,Silver,South,2025,16.0,Repeat
+24,Pooja Joshi,Chennai,Tamil Nadu,2024-04-05,2,3996.0,1486.0,2025-10-23,2025-12-22,2,Bronze,South,2024,9.0,Repeat
+25,Vignesh Krishnan,Mumbai,Maharashtra,2024-03-07,0,0.0,0.0,,,0,Never bought,West,2024,,Never bought
+26,Divya Das,Mumbai,Maharashtra,2025-04-01,2,5018.1,1568.1,2025-04-03,2025-05-12,2,Bronze,West,2025,233.0,Repeat
+27,Kavya Pillai,Pune,Maharashtra,2024-12-21,0,0.0,0.0,,,0,Never bought,West,2024,,Never bought
+28,Aarav Joshi,Bengaluru,Karnataka,2025-09-17,2,7206.3,2406.3,2025-10-05,2025-12-02,2,Bronze,South,2025,29.0,Repeat
+29,Meena Krishnan,Chennai,Tamil Nadu,2024-10-21,6,18092.3,6092.3,2025-02-04,2025-11-16,6,Silver,South,2024,45.0,Repeat
+30,Nivetha Singh,Bengaluru,Karnataka,2025-05-23,0,0.0,0.0,,,0,Never bought,South,2025,,Never bought
+31,Karthik Reddy,Bengaluru,Karnataka,2025-07-16,0,0.0,0.0,,,0,Never bought,South,2025,,Never bought
+32,Vignesh Nair,Delhi,Delhi,2025-07-17,19,62010.35,20370.35,2025-08-04,2025-12-25,20,Gold,North,2025,6.0,Repeat
+33,Vignesh Verma,Kolkata,West Bengal,2025-01-24,0,0.0,0.0,,,0,Never bought,East,2025,,Never bought
+34,Harini Nair,Chennai,Tamil Nadu,2024-06-03,0,0.0,0.0,,,0,Never bought,South,2024,,Never bought
+35,Harini Singh,Chennai,Tamil Nadu,2025-08-26,1,4799.2,499.2,2025-10-19,2025-10-19,1,Bronze,South,2025,73.0,One-time
+36,Pranav Menon,Coimbatore,Tamil Nadu,2024-05-29,0,0.0,0.0,,,0,Never bought,South,2024,,Never bought
+37,Priya Bose,Bengaluru,Karnataka,2025-08-02,1,18414.9,4004.9,2025-11-23,2025-11-23,1,Silver,South,2025,38.0,One-time
+38,Manoj Murthy,Pune,Maharashtra,2024-02-25,3,11073.1,3683.1,2025-02-04,2025-07-08,4,Bronze,West,2024,176.0,Repeat
+39,Rahul Bose,Bengaluru,Karnataka,2025-02-12,2,8615.55,2685.55,2025-06-07,2025-11-10,2,Bronze,South,2025,51.0,Repeat
+40,Lokesh Iyer,Bengaluru,Karnataka,2025-02-14,2,5517.1,2547.1,2025-05-17,2025-09-14,2,Bronze,South,2025,108.0,Repeat
+41,Divya Patel,Chennai,Tamil Nadu,2024-08-01,7,33844.5,10624.5,2025-03-28,2025-11-10,7,Silver,South,2024,51.0,Repeat
+42,Rahul Reddy,Chennai,Tamil Nadu,2025-09-07,6,17689.15,6389.15,2025-10-14,2025-12-16,6,Silver,South,2025,15.0,Repeat
+43,Divya Iyer,Chennai,Tamil Nadu,2024-06-03,7,19604.45,7474.45,2025-02-16,2025-12-04,7,Silver,South,2024,27.0,Repeat
+44,Varsha Iyer,Pune,Maharashtra,2025-09-20,1,539.1,209.1,2025-11-04,2025-11-04,1,Bronze,West,2025,57.0,One-time
+45,Aarav Sharma,Kochi,Kerala,2025-09-20,1,999.0,419.0,2025-10-08,2025-10-08,1,Bronze,South,2025,84.0,One-time
+46,Lokesh Nair,Mumbai,Maharashtra,2024-12-21,9,42232.4,16462.4,2025-02-27,2025-11-22,9,Gold,West,2024,39.0,Repeat
+47,Anitha Rao,Bengaluru,Karnataka,2024-04-28,5,18725.2,7425.2,2025-01-28,2025-06-22,5,Silver,South,2024,192.0,Repeat
+48,Sneha Krishnan,Kolkata,West Bengal,2025-04-22,4,14931.2,5381.2,2025-06-03,2025-11-20,4,Silver,East,2025,41.0,Repeat
+49,Swetha Krishnan,Madurai,Tamil Nadu,2024-05-27,14,30078.4,10828.4,2025-04-14,2025-12-15,15,Silver,South,2024,16.0,Repeat
+50,Meena Gupta,Delhi,Delhi,2025-05-05,9,29854.35,9414.35,2025-06-03,2025-12-24,10,Silver,North,2025,7.0,Repeat
+51,Naveen Reddy,Hyderabad,Telangana,2024-07-29,14,58062.85,19882.85,2025-01-03,2025-12-12,17,Gold,South,2024,19.0,Repeat
+52,Tarun Rao,Chennai,Tamil Nadu,2025-07-10,1,1299.0,649.0,2025-08-10,2025-08-10,1,Bronze,South,2025,143.0,One-time
+53,Rekha Kumar,Delhi,Delhi,2024-11-01,4,11708.35,3688.35,2025-02-19,2025-12-12,6,Bronze,North,2024,19.0,Repeat
+54,Ishaan Sharma,Mumbai,Maharashtra,2024-09-24,41,196595.35,70295.35,2025-01-04,2025-12-28,44,Gold,West,2024,3.0,Repeat
+55,Rekha Reddy,Bengaluru,Karnataka,2024-08-16,4,6592.75,2652.75,2025-01-30,2025-12-05,4,Bronze,South,2024,26.0,Repeat
+56,Varsha Bose,Delhi,Delhi,2024-12-03,8,32780.95,10190.95,2025-01-06,2025-11-19,8,Silver,North,2024,42.0,Repeat
+57,Ishaan Singh,Mumbai,Maharashtra,2024-07-18,2,11364.05,4554.05,2025-08-07,2025-09-01,2,Bronze,West,2024,121.0,Repeat
+58,Pooja Singh,Delhi,Delhi,2024-08-20,7,18376.05,6906.05,2025-02-22,2025-12-06,9,Silver,North,2024,25.0,Repeat
+59,Sanjay Murthy,Bengaluru,Karnataka,2024-01-30,0,0.0,0.0,,,0,Never bought,South,2024,,Never bought
+60,Aarav Menon,Bengaluru,Karnataka,2024-07-17,23,83959.85,33429.85,2025-01-09,2025-12-21,24,Gold,South,2024,10.0,Repeat
+61,Manoj Naidu,Kolkata,West Bengal,2025-04-02,0,0.0,0.0,,,0,Never bought,East,2025,,Never bought
+62,Pooja Rao,Kolkata,West Bengal,2025-01-08,4,16542.0,5782.0,2025-02-17,2025-08-22,4,Silver,East,2025,131.0,Repeat
+63,Karthik Singh,Chennai,Tamil Nadu,2025-04-26,1,4796.0,2106.0,2025-12-20,2025-12-20,1,Bronze,South,2025,11.0,One-time
+64,Sanjay Gupta,Coimbatore,Tamil Nadu,2025-09-16,0,0.0,0.0,,,0,Never bought,South,2025,,Never bought
+65,Naveen Kumar,Bengaluru,Karnataka,2024-12-18,1,5097.0,2487.0,2025-12-03,2025-12-03,1,Bronze,South,2024,28.0,One-time
+66,Pooja Sharma,Kochi,Kerala,2024-05-02,7,26514.25,10964.25,2025-01-06,2025-11-19,7,Silver,South,2024,42.0,Repeat
+67,Rekha Pillai,Delhi,Delhi,2024-07-23,6,25693.7,8443.7,2025-02-18,2025-09-21,7,Silver,North,2024,101.0,Repeat
+68,Swetha Reddy,Bengaluru,Karnataka,2024-12-06,17,52795.4,20025.4,2025-01-05,2025-12-24,20,Gold,South,2024,7.0,Repeat
+69,Karthik Pillai,Bengaluru,Karnataka,2024-03-27,34,124980.05,43900.05,2025-01-03,2025-12-06,38,Gold,South,2024,25.0,Repeat
+70,Lavanya Reddy,Chennai,Tamil Nadu,2024-05-10,3,10833.1,3703.1,2025-03-21,2025-06-23,3,Bronze,South,2024,191.0,Repeat
+71,Aarav Nair,Hyderabad,Telangana,2025-04-21,6,41432.95,9672.95,2025-07-05,2025-12-26,6,Gold,South,2025,5.0,Repeat
+72,Pooja Nair,Mumbai,Maharashtra,2025-09-02,8,15445.6,5755.6,2025-09-23,2025-12-20,9,Silver,West,2025,11.0,Repeat
+73,Swetha Rao,Chennai,Tamil Nadu,2025-07-15,3,11523.3,3793.3,2025-08-05,2025-11-09,3,Bronze,South,2025,52.0,Repeat
+74,Nivetha Kumar,Chennai,Tamil Nadu,2024-04-15,16,73070.5,27540.5,2025-01-30,2025-12-17,16,Gold,South,2024,14.0,Repeat
+75,Tarun Nair,Bengaluru,Karnataka,2024-07-18,7,21624.6,7504.6,2025-03-14,2025-12-24,9,Silver,South,2024,7.0,Repeat
+76,Naveen Patel,Chennai,Tamil Nadu,2024-08-05,28,123542.15,44752.15,2025-01-10,2025-12-18,31,Gold,South,2024,13.0,Repeat
+77,Kavya Murthy,Coimbatore,Tamil Nadu,2025-08-23,2,12748.45,4268.45,2025-11-29,2025-12-25,3,Silver,South,2025,6.0,Repeat
+78,Arun Menon,Hyderabad,Telangana,2024-05-14,0,0.0,0.0,,,0,Never bought,South,2024,,Never bought
+79,Divya Rao,Pune,Maharashtra,2025-08-20,1,4458.05,1508.05,2025-12-26,2025-12-26,1,Bronze,West,2025,5.0,One-time
+80,Naveen Murthy,Bengaluru,Karnataka,2025-05-28,3,6946.2,2336.2,2025-07-09,2025-11-18,5,Bronze,South,2025,43.0,Repeat
